@@ -66,10 +66,6 @@
   <img src="https://streak-stats.demolab.com?user=surajpatil819575-ui&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=10B981&currStreakLabel=22D3EE" />
 </div>
 
----
-
-### Contribution Snake
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
