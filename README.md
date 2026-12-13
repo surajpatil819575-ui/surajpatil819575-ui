@@ -65,3 +65,21 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=surajpatil819575-ui&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=10B981&currStreakLabel=22D3EE" />
 </div>
+---
+
+### Contribution Snake
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/surajpatil819575-ui/surajpatil819575-ui/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/surajpatil819575-ui/surajpatil819575-ui/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/surajpatil819575-ui/surajpatil819575-ui/output/github-contribution-grid-snake.svg"
+  />
+</picture>
