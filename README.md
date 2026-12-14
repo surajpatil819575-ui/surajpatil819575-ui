@@ -12,12 +12,12 @@
   <a href="https://github.com/surajpatil819575-ui/freelancehub">
     <img src="https://img.shields.io/badge/Featured_Project-FreelanceHub-6366F1?style=for-the-badge&logo=github" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:surajpatil819575@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://leetcode.com/u/Tgw9VFKvsz/" target="blank">
+<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
+</a>
   <img src="https://komarev.com/ghpvc/?username=surajpatil819575-ui&style=for-the-badge&color=0891b2" alt="Profile views" />
 </p>
 
