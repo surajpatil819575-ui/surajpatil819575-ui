@@ -66,8 +66,8 @@ I'm a final-year Computer Engineering student who enjoys building the backend of
 ## 📊 GitHub Stats
  
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=surajpatil819575-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=10B981" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajpatil819575-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top languages" />
+ <img height="170" src="https://github-stats-extended.vercel.app/api?username=surajpatil819575-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=10B981" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=surajpatil819575-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top languages" />
 </div>
  
 <div align="center">
